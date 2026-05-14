@@ -1,0 +1,32 @@
+{
+  "id": "post_uuid_12345",
+  "create_at": 1704880200000,
+  "update_at": 1704880200000,
+  "edit_at": 0,
+  "delete_at": 0,
+  "is_pinned": false,
+  "user_id": "user_uuid_12345",
+  "channel_id": "channel_uuid_12345",
+  "root_id": "",
+  "parent_id": "",
+  "original_id": "",
+  "message": "Welcome to the IT Department team! This is where we discuss technical matters and share updates.",
+  "type": "system_message",
+  "props": {
+    "from_webhook": false,
+    "override_username": ""
+  },
+  "hashtags": "",
+  "pending_post_id": "",
+  "reply_count": 2,
+  "last_reply_at": 1704881000000,
+  "participants": [
+    "user_uuid_12345",
+    "user_uuid_67890"
+  ],
+  "metadata": {
+    "priority": {
+      "priority": "normal"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "jsonl": {
+    "format": "Bulk Import JSONL",
+    "version": 1,
+    "recordOrder": ["version", "team", "channel", "user", "post", "direct_channel", "direct_post"],
+    "lineFormat": "One JSON object per line (no array wrapper)",
+    "recordTypes": {
+      "version": {
+        "description": "Bulk import version",
+        "example": "{\"type\": \"version\", \"version\": 1}"
+      },
+      "team": {
+        "description": "Team record",
+        "requiredFields": ["type", "team"],
+        "teamFields": {
+          "name": "Team URL slug (lowercase, no spaces)",
+          "display_name": "Team display name",
+          "type": "O (open) or P (private)"
+        }
+      },
+      "channel": {
+        "description": "Channel record",
+        "requiredFields": ["type", "channel"],
+        "channelFields": {
+          "team": "Team name (must exist)",
+          "name": "Channel URL slug (lowercase, no spaces)",
+          "display_name": "Channel display name",
+          "type": "O (open) or P (private)"
+        }
+      },
+      "user": {
+        "description": "User account",
+        "requiredFields": ["type", "user"],
+        "userFields": {
+          "username": "Unique username (3-64 chars, lowercase)",
+          "email": "User email address",
+          "nickname": "Display name",
+          "password": "Initial password (optional)"
+        }
+      },
+      "post": {
+        "description": "Message/post",
+        "requiredFields": ["type", "post"],
+        "postFields": {
+          "team": "Team name",
+          "channel": "Channel name",
+          "user": "Username",
+          "message": "Message content (HTML stripped)",
+          "create_at": "Unix timestamp in milliseconds (13 digits)"
+        }
+      }
+    },
+    "constraints": {
+      "teamNameLength": "1-64 characters",
+      "channelNameLength": "1-64 characters",
+      "usernameLength": "3-64 characters",
+      "messageMaxLength": "4000 characters",
+      "timestampFormat": "Unix epoch milliseconds (13 digits)"
+    },
+    "validation": {
+      "recordsMustBeOnSeparateLines": true,
+      "noArrayWrapper": true,
+      "utf8Encoding": true,
+      "validJsonPerLine": true
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "type": "message",
+  "id": "1704880200000",
+  "createdDateTime": "2024-01-10T14:30:00Z",
+  "lastModifiedDateTime": "2024-01-10T14:30:00Z",
+  "from": {
+    "application": null,
+    "device": null,
+    "conversation": null,
+    "user": {
+      "id": "8ea0e38b-efb3-4757-924a-5f94061cf8c2",
+      "displayName": "John Doe",
+      "userPrincipalName": "john.doe@company.com"
+    }
+  },
+  "body": {
+    "contentType": "html",
+    "content": "<div><p>Welcome to the IT Department team! This is where we discuss technical matters and share updates.</p></div>"
+  },
+  "summary": null,
+  "chatId": null,
+  "importance": "normal",
+  "locale": "en-us",
+  "webUrl": "https://teams.microsoft.com/l/message/abc123def456@thread.tacv2/1704880200000?groupId=48b6183d-ff12-458b-ae2b-37bef6628149&tenantId=organization-id",
+  "policyViolation": null,
+  "etag": "1704880200000",
+  "reactions": []
+}

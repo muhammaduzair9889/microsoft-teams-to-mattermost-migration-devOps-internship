@@ -1,0 +1,31 @@
+{
+  "graphAPI": {
+    "baseUrl": "https://graph.microsoft.com/v1.0",
+    "endpoints": {
+      "teams": "/me/joinedTeams",
+      "channels": "/teams/{teamId}/channels",
+      "messages": "/teams/{teamId}/channels/{channelId}/messages",
+      "users": "/users"
+    },
+    "pagination": {
+      "pageSize": 50,
+      "maxRetries": 5,
+      "initialDelayMs": 500,
+      "backoffFactor": 2.0
+    },
+    "rateLimit": {
+      "requestsPerMinute": 10000,
+      "throttleDelayMs": 100,
+      "retryAfterHeader": "Retry-After"
+    },
+    "timeout": {
+      "requestTimeoutMs": 30000,
+      "connectionTimeoutMs": 10000
+    }
+  },
+  "filters": {
+    "messageTypes": ["message", "system_message"],
+    "minMessageLength": 1,
+    "excludeSystemMessages": false
+  }
+}

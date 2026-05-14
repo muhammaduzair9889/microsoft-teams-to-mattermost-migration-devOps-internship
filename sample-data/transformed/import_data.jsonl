@@ -1,0 +1,12 @@
+{"type": "version", "version": 1}
+{"type": "team", "team": {"name": "it-department", "display_name": "IT Department", "type": "O"}}
+{"type": "channel", "channel": {"team": "it-department", "name": "general", "display_name": "General", "type": "O"}}
+{"type": "channel", "channel": {"team": "it-department", "name": "announcements", "display_name": "Announcements", "type": "O"}}
+{"type": "team", "team": {"name": "hr-team", "display_name": "HR Team", "type": "O"}}
+{"type": "channel", "channel": {"team": "hr-team", "name": "general", "display_name": "General", "type": "O"}}
+{"type": "user", "user": {"username": "john-doe", "email": "john.doe@company.com", "nickname": "John Doe"}}
+{"type": "user", "user": {"username": "sarah-khan", "email": "sarah.khan@company.com", "nickname": "Sarah Khan"}}
+{"type": "user", "user": {"username": "admin", "email": "admin@company.com", "nickname": "Administrator"}}
+{"type": "post", "post": {"team": "it-department", "channel": "general", "user": "john-doe", "message": "Welcome to the IT Department team!", "create_at": 1704880200000}}
+{"type": "post", "post": {"team": "it-department", "channel": "general", "user": "sarah-khan", "message": "Thanks for the welcome message. Looking forward to collaborating here.", "create_at": 1704880260000}}
+{"type": "post", "post": {"team": "it-department", "channel": "announcements", "user": "admin", "message": "Migration to Mattermost is scheduled for next month.", "create_at": 1704882000000}}
